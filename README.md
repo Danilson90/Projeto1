@@ -1,18 +1,61 @@
-# Projeto1# Catálogo de Produtos - DummyJSON API
+#  🛍️ Catálogo de Produtos – DummyJSON API
 
-Uma aplicação web simples e responsiva que consome a API pública [DummyJSON](https://dummyjson.com/) para exibir um catálogo de produtos com funcionalidade de busca em tempo real.
+Um catálogo de produtos desenvolvido com HTML, CSS, Bootstrap e JavaScript, que consome a API pública DummyJSON para exibir produtos de forma dinâmica e responsiva.
 
-## Tecnologias Utilizadas
+O projeto permite visualizar um catálogo de produtos e realizar buscas em tempo real, proporcionando uma experiência simples, intuitiva e agradável ao usuário.
 
-* **HTML5:** Estrutura semântica da página.
-* **CSS3:** Estilização customizada, truncamento de texto e animações de hover nos cards.
-* **Bootstrap 5.3:** Sistema de grid responsivo, componentes de interface (Navbar, Cards, Spinners, Alerts) e utilitários.
-* **JavaScript (ES6+):** Consumo assíncrono de API REST com `fetch` e `async/await`, manipulação dinâmica do DOM e tratamento de eventos.
+#  🚀 Funcionalidades
+Listagem de produtos: Consumo de dados da API DummyJSON para exibição dinâmica dos produtos.
+Busca em tempo real: Pesquisa de produtos de acordo com o termo digitado pelo usuário.
+Layout responsivo: Interface adaptável a diferentes tamanhos de tela, como desktops, tablets e smartphones.
+Feedback visual: Indicadores de carregamento (Spinners) e mensagens de alerta para melhorar a experiência do usuário.
+Cards interativos: Efeitos de hover para proporcionar uma navegação mais dinâmica.
 
-## Estrutura de Arquivos
+#  🛠️ Tecnologias Utilizadas
+Tecnologia	Descrição
+HTML5	Estruturação semântica do conteúdo da aplicação.
+CSS3	Estilização personalizada, truncamento de textos e animações de hover.
+Bootstrap 5.3	Grid responsivo, Navbar, Cards, Spinners, Alerts e utilitários de estilização.
+JavaScript (ES6+)	Consumo da API REST, manipulação do DOM e gerenciamento de eventos.
+Fetch API	Realização de requisições HTTP assíncronas.
+Async/Await	Gerenciamento de operações assíncronas e tratamento de erros.
+#  📂 Estrutura do Projeto
+Projeto1/
 
-```text
-├── index.html      # Estrutura principal e importação do Bootstrap
-├── style.css       # Estilos complementares e ajustes visuais
-├── script.js       # Lógica de requisição na API e renderização dos produtos
+├── index.html      # Estrutura principal da aplicação
+
+├── style.css       # Estilos personalizados
+
+├── script.js       # Lógica de consumo da API e renderização
+
 └── README.md       # Documentação do projeto
+
+#  🌐 API Utilizada
+
+O projeto utiliza a API pública DummyJSON, que disponibiliza dados fictícios para testes e desenvolvimento de aplicações.
+
+Documentação: https://dummyjson.com/docs/products
+Endpoint utilizado: https://dummyjson.com/products
+#  ▶️ Como Executar o Projeto
+Faça o clone deste repositório:
+bash
+git clone URL_DO_SEU_REPOSITORIO
+
+Acesse a pasta do projeto:
+bash
+cd Projeto1
+
+Abra o arquivo index.html no navegador.
+
+Você também pode utilizar a extensão Live Server do Visual Studio Code para executar o projeto em um servidor local.
+
+#  🎯 Objetivo do Projeto
+
+Este projeto foi desenvolvido com o objetivo de praticar e aprimorar conhecimentos em desenvolvimento web front-end, especialmente:
+
+Manipulação dinâmica do DOM.
+Eventos e funcionalidades com JavaScript.
+Construção de interfaces responsivas com Bootstrap.
+Organização e estruturação de projetos web.
+
+Desenvolvido como projeto de estudo em desenvolvimento Front-end. 💻
