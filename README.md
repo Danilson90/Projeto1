@@ -20,9 +20,8 @@ JavaScript (ES6+)	Consumo da API REST, manipulação do DOM e gerenciamento de e
 Fetch API	Realização de requisições HTTP assíncronas.
 Async/Await	Gerenciamento de operações assíncronas e tratamento de erros.
 #  📂 Estrutura do Projeto
-text
 Projeto1/
-│
+
 ├── index.html      # Estrutura principal da aplicação
 
 ├── style.css       # Estilos personalizados
