@@ -24,8 +24,11 @@ text
 Projeto1/
 │
 ├── index.html      # Estrutura principal da aplicação
+
 ├── style.css       # Estilos personalizados
+
 ├── script.js       # Lógica de consumo da API e renderização
+
 └── README.md       # Documentação do projeto
 
 #  🌐 API Utilizada
